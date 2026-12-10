@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="glass.css"><style>body{width:1600px;height:1000px;}</style></head><body><div class="page"><div class="hd"><h1>How the load stops</h1><p class="muted">The app stops the run when any of these conditions occurs.</p></div><div class="stage">
+<div class="flow">
+<div class="col"><div class="glass box"><h3>Stop button</h3><p>End the run early.</p></div><div class="glass box"><h3>Countdown</h3><p>The 60-second timer reaches zero.</p></div><div class="glass box"><h3>Thermal state</h3><p>macOS reports serious or critical heat.</p></div></div>
+<div class="arrow" aria-hidden="true">&#8594;</div>
+<div class="col"><div class="glass box a"><h3>Blaster</h3><p>Set the shared stop flag and clear the countdown.</p></div></div>
+<div class="arrow" aria-hidden="true">&#8594;</div>
+<div class="col"><div class="glass box"><h3>Worker threads</h3><p>Exit their busy loops after seeing the stop flag.</p></div></div>
+</div>
+</div></div></body></html>
