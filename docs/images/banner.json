@@ -1,0 +1,12 @@
+{
+  "title": "Fan Blast",
+  "eyebrow": "macOS utility",
+  "tagline": "Load your Mac’s CPU to hear the fans and check how your cooling responds.",
+  "chips": ["Swift", "SwiftUI", "macOS", "GNU Make"],
+  "accent": "#F05138",
+  "stats": [
+    ["60 s", "Window countdown"],
+    ["97", "Lines of Swift"],
+    [">300%", "CPU test threshold"]
+  ]
+}
